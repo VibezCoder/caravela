@@ -1,0 +1,7 @@
+{
+  "name": "caravela-concept",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve public"
+  }
+}
