@@ -4,7 +4,7 @@ import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} fro
 const FILE=path.join(path.dirname(fileURLToPath(import.meta.url)),'../public/index.html');
 const T=190,G=660,H=840;
 let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
-const R=(a,b)=>a+(b-a)*rnd();const n=v=>+(+v).toFixed(1);const r5=v=>Math.round(v);
+const R=(a,b)=>a+(b-a)*rnd();const n=v=>Math.round(+v)||0;const r5=v=>Math.round(v);
 const p=(d,c,x='')=>`<path class="${c}" d="${d}"${x}/>`;
 const D=(d,c='l')=>`<path class="${c} d" pathLength="1" d="${d}"/>`;
 const rect=(x,y,w,h,c)=>p(`M${n(x)} ${n(y)}h${n(w)}v${n(h)}h${n(-w)}z`,c);
